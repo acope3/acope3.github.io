@@ -16,3 +16,8 @@ projects/
 # Other files
 .DS_Store
 .tweet-cache
+
+# Local files unrelated to the website
+test.JSON
+test_good.JSON
+.claude/
