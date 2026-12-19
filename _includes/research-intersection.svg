@@ -4,28 +4,31 @@
 
 	<g class="petal petal-evo">
 		<circle cx="320" cy="165" r="125"/>
-		<text class="petal-label" x="320" y="97">Evolutionary genetics</text>
-		<text class="petal-sub" x="320" y="117">population genetics</text>
-		<text class="petal-sub" x="320" y="133">phylogenetics</text>
+		<text class="petal-label" x="320" y="90">Evolutionary genetics</text>
+		<text class="petal-sub" x="320" y="110">population genetics</text>
+		<text class="petal-sub" x="320" y="126">phylogenetics</text>
+		<text class="petal-sub" x="320" y="142">molecular evolution</text>
 	</g>
 	<g class="petal petal-mol">
 		<circle cx="205" cy="280" r="125"/>
-		<text class="petal-label" x="142" y="262">Molecular</text>
-		<text class="petal-label" x="142" y="282">biology</text>
-		<text class="petal-sub" x="142" y="302">translation</text>
-		<text class="petal-sub" x="142" y="318">protein synthesis</text>
+		<text class="petal-label" x="142" y="254">Molecular</text>
+		<text class="petal-label" x="142" y="274">biology</text>
+		<text class="petal-sub" x="142" y="294">transcription</text>
+		<text class="petal-sub" x="142" y="310">translation</text>
+		<text class="petal-sub" x="142" y="326">tRNA</text>
 	</g>
 	<g class="petal petal-bio">
 		<circle cx="435" cy="280" r="125"/>
-		<text class="petal-label" x="495" y="272">Bioinformatics</text>
-		<text class="petal-sub" x="495" y="292">statistical models</text>
-		<text class="petal-sub" x="495" y="308">software</text>
+		<text class="petal-label" x="486" y="272">Bioinformatics</text>
+		<text class="petal-sub" x="486" y="292">statistical models</text>
+		<text class="petal-sub" x="486" y="308">software development</text>
 	</g>
 	<g class="petal petal-omics">
 		<circle cx="320" cy="395" r="125"/>
-		<text class="petal-label" x="320" y="447">Omics technologies</text>
-		<text class="petal-sub" x="320" y="467">transcriptomics</text>
-		<text class="petal-sub" x="320" y="483">proteomics</text>
+		<text class="petal-label" x="320" y="440">Omics technologies</text>
+		<text class="petal-sub" x="320" y="460">RNA-seq</text>
+		<text class="petal-sub" x="320" y="476">Ribo-seq</text>
+		<text class="petal-sub" x="320" y="492">LC-MS/MS</text>
 	</g>
 
 	<g class="core">
