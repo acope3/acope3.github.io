@@ -1,0 +1,50 @@
+# Academic history shown on the Contact & Social page, oldest first.
+# For each entry, fill in `years` and the lab `url`s; an advisor without a url is shown as plain text.
+# Mark the position you currently hold with `current: true`.
+
+- role: B.Sc., Mathematics and Computer Science
+  institution: Centre College
+  years: ""
+  description: >-
+    Placeholder: a sentence or two on how studying mathematics and computer science led you toward computational biology.
+
+- role: Ph.D., Genome Science and Technology
+  institution: University of Tennessee, Knoxville
+  years: ""
+  advisors:
+    - name: Dr. Michael Gilchrist
+      url: ""
+    - name: Dr. Bob Hettich
+      url: ""
+  description: >-
+    Placeholder: a sentence or two on your dissertation research.
+
+- role: NIH-IRACDA Postdoctoral Fellow
+  institution: Rutgers University
+  years: ""
+  advisors:
+    - name: Dr. Premal Shah
+      url: https://theshahlab.org/
+    - name: Dr. Matt Pennell
+      url: ""
+  description: >-
+    Placeholder: a sentence or two on your research and teaching training as an INSPIRE fellow.
+
+- role: Postdoctoral Scholar
+  institution: Vanderbilt University
+  years: ""
+  advisors:
+    - name: Dr. Antonis Rokas
+      url: ""
+  description: >-
+    Placeholder: a sentence or two on your work in the Rokas lab.
+
+- role: Postdoctoral Scholar
+  institution: University of Oregon
+  years: ""
+  current: true
+  advisors:
+    - name: Dr. Roshni Patel
+      url: ""
+  description: >-
+    Placeholder: a sentence or two on your current work.

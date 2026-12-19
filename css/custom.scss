@@ -356,6 +356,140 @@ blockquote {
 	}
 }
 
+/* contact page: academic history timeline */
+
+.history {
+	list-style: none;
+	padding-left: 0;
+	margin-left: 8px;
+	border-left: 2px solid #e7e7e7;
+}
+
+.history-item {
+	position: relative;
+	padding: 0 0 30px 28px;
+
+	&:before {
+		content: "";
+		position: absolute;
+		left: -8px;
+		top: 4px;
+		width: 14px;
+		height: 14px;
+		border-radius: 50%;
+		background: #fff;
+		border: 2px solid $gray-light;
+	}
+
+	&:last-child {
+		padding-bottom: 0;
+	}
+}
+
+.history-current:before {
+	background: $primary;
+	border-color: $primary;
+}
+
+.history-meta {
+	color: $gray-light;
+	min-height: 4px;
+	margin-bottom: 2px;
+}
+
+.history-badge {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	background: $primary;
+	color: #fff;
+	font-size: 12px;
+	font-weight: normal;
+}
+
+.history-institution {
+	font-size: 16px;
+	font-weight: 300;
+	color: $gray;
+	margin-top: 2px;
+}
+
+.history-advisors {
+	margin-top: 6px;
+}
+
+.history-description {
+	margin-top: 8px;
+	margin-bottom: 0;
+	font-size: 15px;
+	font-weight: 300;
+}
+
+/* research page: overview and discipline diagram */
+
+.research-overview .lead-text {
+	font-size: 19px;
+	line-height: 1.5;
+}
+
+.research-viz {
+	display: block;
+	width: 100%;
+	max-width: 460px;
+	margin: 10px auto 0;
+	font-family: inherit;
+
+	.petal circle {
+		fill-opacity: 0.16;
+		stroke-width: 1.5;
+		transition: fill-opacity 0.2s;
+	}
+
+	.petal:hover circle {
+		fill-opacity: 0.32;
+	}
+
+	.petal-evo circle { fill: $primary; stroke: $primary; }
+	.petal-mol circle { fill: #2b6cb0; stroke: #2b6cb0; }
+	.petal-bio circle { fill: #2a8a7e; stroke: #2a8a7e; }
+	.petal-omics circle { fill: #c98a1c; stroke: #c98a1c; }
+
+	text {
+		text-anchor: middle;
+		pointer-events: none;
+	}
+
+	.petal-label {
+		font-size: 17px;
+		font-weight: 400;
+		fill: #333;
+	}
+
+	.petal-sub {
+		font-size: 12px;
+		font-weight: 300;
+		fill: $gray;
+	}
+
+	.core circle {
+		fill: #fff;
+		stroke: $primary;
+		stroke-width: 2.5;
+	}
+
+	.core-label {
+		font-size: 15px;
+		font-weight: 600;
+		fill: $primary;
+	}
+}
+
+@media (max-width: 991px) {
+	.research-viz {
+		margin-top: 30px;
+	}
+}
+
 .talkbox {
 	min-height: 100px;
 }

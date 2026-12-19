@@ -1,0 +1,36 @@
+<svg class="research-viz" viewBox="40 30 560 500" role="img" aria-labelledby="research-viz-title research-viz-desc" xmlns="http://www.w3.org/2000/svg">
+	<title id="research-viz-title">Where my research sits</title>
+	<desc id="research-viz-desc">Four overlapping circles for evolutionary genetics, molecular biology, bioinformatics, and omics technologies, with my research program at the center where they all meet.</desc>
+
+	<g class="petal petal-evo">
+		<circle cx="320" cy="165" r="125"/>
+		<text class="petal-label" x="320" y="97">Evolutionary genetics</text>
+		<text class="petal-sub" x="320" y="117">population genetics</text>
+		<text class="petal-sub" x="320" y="133">phylogenetics</text>
+	</g>
+	<g class="petal petal-mol">
+		<circle cx="205" cy="280" r="125"/>
+		<text class="petal-label" x="142" y="262">Molecular</text>
+		<text class="petal-label" x="142" y="282">biology</text>
+		<text class="petal-sub" x="142" y="302">translation</text>
+		<text class="petal-sub" x="142" y="318">protein synthesis</text>
+	</g>
+	<g class="petal petal-bio">
+		<circle cx="435" cy="280" r="125"/>
+		<text class="petal-label" x="495" y="272">Bioinformatics</text>
+		<text class="petal-sub" x="495" y="292">statistical models</text>
+		<text class="petal-sub" x="495" y="308">software</text>
+	</g>
+	<g class="petal petal-omics">
+		<circle cx="320" cy="395" r="125"/>
+		<text class="petal-label" x="320" y="447">Omics technologies</text>
+		<text class="petal-sub" x="320" y="467">transcriptomics</text>
+		<text class="petal-sub" x="320" y="483">proteomics</text>
+	</g>
+
+	<g class="core">
+		<circle cx="320" cy="280" r="62"/>
+		<text class="core-label" x="320" y="274">Evolutionary</text>
+		<text class="core-label" x="320" y="294">proteomics</text>
+	</g>
+</svg>

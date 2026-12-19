@@ -2,3 +2,5 @@
 *
 # Except this file
 !.gitignore
+# Except the academic history shown on the Contact & Social page
+!history.yml

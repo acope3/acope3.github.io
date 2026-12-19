@@ -94,3 +94,43 @@ categories:
 		</ul>
 	</div>
 </div>
+
+<div class="bigspacer"></div>
+<div class="bigspacer"></div>
+
+<!-- Academic history: entries come from _data/history.yml -->
+<div class="row">
+	<div class="col-lg-12">
+		<div class="title">Academic journey</div>
+	</div>
+</div>
+
+<div class="bigspacer"></div>
+
+<div class="row">
+	<div class="col-lg-10">
+		<ol class="history">
+			{% for stop in site.data.history %}
+			<li class="history-item{% if stop.current %} history-current{% endif %}">
+				<div class="history-meta note">
+					{% if stop.years and stop.years != "" %}{{ stop.years }}{% endif %}
+					{% if stop.current %}<span class="history-badge">Current</span>{% endif %}
+				</div>
+				<div class="smallhead">{{ stop.role }}</div>
+				<div class="history-institution">{{ stop.institution }}</div>
+				{% if stop.advisors %}
+				<div class="history-advisors note">
+					{% if stop.advisors.size > 1 %}Advisors:{% else %}Advisor:{% endif %}
+					{% for advisor in stop.advisors %}
+						{% if advisor.url and advisor.url != "" %}<a href="{{ advisor.url }}">{{ advisor.name }}</a>{% else %}{{ advisor.name }}{% endif %}{% unless forloop.last %}, {% endunless %}
+					{% endfor %}
+				</div>
+				{% endif %}
+				{% if stop.description %}
+				<p class="history-description">{{ stop.description }}</p>
+				{% endif %}
+			</li>
+			{% endfor %}
+		</ol>
+	</div>
+</div>
