@@ -22,7 +22,7 @@ categories:
 		<img class="contact-photo" src="{{ member.image }}" alt="Photo of {{ member.title }}">
 	</div>
 	<div class="col-md-8 col-lg-9">
-		<div class="head">{{ member.title }}</div>
+		<div class="head">{{ member.display_name | default: member.title }}</div>
 		<p class="note">{{ member.position }}</p>
 		<div class="spacer"></div>
 
@@ -46,7 +46,7 @@ categories:
 			<li>
 				<i class="fa fa-graduation-cap fa-fw"></i>
 				<span class="contact-label">Google Scholar</span>
-				<a href="https://scholar.google.com/citations?user={{ member.scholar }}">{{ member.title }}</a>
+				<a href="https://scholar.google.com/citations?user={{ member.scholar }}">{{ member.display_name | default: member.title }}</a>
 			</li>
 			{% endif %}
 			{% if member.orcid %}
