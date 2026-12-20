@@ -3,48 +3,48 @@
 # Mark the position you currently hold with `current: true`.
 
 - role: B.Sc., Mathematics and Computer Science
-  institution: Centre College
-  years: ""
+  institution: Centre College, Danville, KY
+  years: "2011-2015"
   description: >-
-    Placeholder: a sentence or two on how studying mathematics and computer science led you toward computational biology.
+    In my sophomore year, I took a 3-week course introducing me to concepts in computational science. This course really showed me the potential power of applying mathematics and computation to studying biology, setting me on the road to where I am now.
 
 - role: Ph.D., Genome Science and Technology
   institution: University of Tennessee, Knoxville
-  years: ""
+  years: "2015 - July 2020"
   advisors:
     - name: Dr. Michael Gilchrist
-      url: ""
+      url: "https://eeb.utk.edu/people/michael-gilchrist/"
     - name: Dr. Bob Hettich
-      url: ""
+      url: "https://www.ornl.gov/staff/robert-bob-l-hettich/"
   description: >-
-    Placeholder: a sentence or two on your dissertation research.
+    My math background naturally attracted me to research in evolutionary genetics, which has a well-established mathematical and statistical foundation. My computational background made me want to tackle the challenge of omics data analysis. So, I chose both. Dr. Gilchrist's lab developed evolutionary models to analyze omics data. Dr. Hettich's lab used mass spectrometry-based proteomics to understand the impact of the proteome on biology. It was during this time that I truly gained an appreciation for uniting theoretical with empirical biology. 
 
 - role: NIH-IRACDA Postdoctoral Fellow
   institution: Rutgers University
-  years: ""
+  years: "July 2020 - Aug. 2024 (fellow from 2021-2024)"
   advisors:
     - name: Dr. Premal Shah
       url: https://theshahlab.org/
     - name: Dr. Matt Pennell
-      url: ""
+      url: "https://www.pennell-lab.com/"
   description: >-
-    Placeholder: a sentence or two on your research and teaching training as an INSPIRE fellow.
+    Wanting to continue to expand my theoretical and empirical chops, I went on to work with Dr. Premal Shah at Rutgers University. In addition to Dr. Shah's background in evolutionary genetics, his lab was doing some excellent mechanistic work that took advantage of Ribo-seq, a sequencing approach that measures actively translating ribosomes at codon-level resolution. While in the Shah lab, I improved my understanding of next-generation sequencing techniques that complemented my understanding of mass spectrometry-based proteomics. About midway through my career, I added Dr. Matt Pennell at USC (now at Cornell University) as a co-advisor, helping solidify my understanding of phylogenetic comparative methods. 
 
 - role: Postdoctoral Scholar
   institution: Vanderbilt University
-  years: ""
+  years: "Sept. 2024 - Aug. 2026"
   advisors:
     - name: Dr. Antonis Rokas
-      url: ""
+      url: "https://lab.vanderbilt.edu/rokaslab/"
   description: >-
-    Placeholder: a sentence or two on your work in the Rokas lab.
+    Up to this point in my career, my research largely focused on evolutionary patterns at the molecular level, but I wanted to link these changes at the molecular level to complex phenotypes. To this end, I began working with Dr. Antonis Rokas, studying the emergence of opportunistic pathogenicity in the fungal genus <i>Aspergillus</i>. Although my time with the Rokas lab recently ended due to funding constraints, much of this work is on-going.
 
 - role: Postdoctoral Scholar
   institution: University of Oregon
-  years: ""
+  years: "Dec. 2026 - present"
   current: true
   advisors:
     - name: Dr. Roshni Patel
-      url: ""
+      url: "https://roshnipatel.github.io/"
   description: >-
-    Placeholder: a sentence or two on your current work.
+    This is very early on, so I don't want to say too much, but Dr. Roshni Patel and I have some really exciting ideas related to understanding the evolution of gene regulation in humans and extracting information about this evolution in GWAS. 
