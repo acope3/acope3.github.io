@@ -310,6 +310,11 @@ blockquote {
 	min-height: 140px;
 }
 
+/* Wrap long DOIs and file names so they stay in the sidebar */
+.paper-links {
+	overflow-wrap: anywhere;
+}
+
 .projectbox {
 	min-height: 120px;
 }

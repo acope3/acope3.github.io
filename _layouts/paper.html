@@ -27,7 +27,7 @@ layout: default
 <div class="row">
 	<div class="col-lg-3">
 		<div class="bigspacer"></div>
-		<div class="glyphbox note">
+		<div class="glyphbox note paper-links">
 			{% if page.pdf %}
 			<div class="smallhead">
 				PDF
@@ -57,7 +57,8 @@ layout: default
 			<div class="pad-left note">
 				<div class="smallspacer"></div>
 				<i class="fa fa-external-link fa-fw"></i>
-				<a class="off" href="https://doi.org/{{ page.doi }}">{{ page.doi }}</a>
+				{% assign doi = page.doi | remove: 'https://doi.org/' | remove: 'http://doi.org/' %}
+				<a class="off" href="https://doi.org/{{ doi }}">{{ doi | replace: "/", "/<wbr>" }}</a>
 			</div>
 			<div class="bigspacer"></div>
 			{% endif %}
